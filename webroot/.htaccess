@@ -1,0 +1,26 @@
+# Forcer HTTPS (obligatoire pour les empreintes)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Désactiver la liste des répertoires
+Options -Indexes
+
+# Protéger les fichiers sensibles
+<FilesMatch "^(install\.sql|maj-securite\.sql|.*\.md)$">
+  Require all denied
+</FilesMatch>
+
+# Le service worker doit être revérifié à chaque visite
+<Files "sw.js">
+  Header always set Cache-Control "no-cache"
+</Files>
+
+# En-têtes de sécurité
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Permissions-Policy "geolocation=(), camera=(self)"
+</IfModule>

@@ -1,0 +1,18 @@
+# Configuration locale (contient les identifiants de la base)
+config-cartes/config.php
+config-cartes/.read
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Syncthing
+.stversions/
+.stfolder*
+.stignore*
+
+# Journaux
+*.log
+
+# Fichier propre à l'installation d'origine
+redirect-ecosia.php

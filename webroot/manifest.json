@@ -1,0 +1,23 @@
+{
+  "name": "Cartes Cadeaux",
+  "short_name": "Cartes",
+  "description": "Gérer les cartes-cadeaux de la famille : solde, historique, cartes à ne jamais oublier.",
+  "start_url": "./?v=2",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1e1e2e",
+  "theme_color": "#1e1e2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

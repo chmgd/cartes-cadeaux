@@ -1,0 +1,2 @@
+# Interdire tout accès direct au dossier includes/ (contient config.php avec le token)
+Require all denied
